@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/adhikasp/mcp-client-cli/releases/266650589",
-  "assets_url": "https://api.github.com/repos/adhikasp/mcp-client-cli/releases/266650589/assets",
-  "upload_url": "https://uploads.github.com/repos/adhikasp/mcp-client-cli/releases/266650589/assets{?name,label}",
-  "html_url": "https://github.com/adhikasp/mcp-client-cli/releases/tag/v1.0.5",
-  "id": 266650589,
+  "url": "https://api.github.com/repos/adhikasp/mcp-client-cli/releases/487747523",
+  "assets_url": "https://api.github.com/repos/adhikasp/mcp-client-cli/releases/487747523/assets",
+  "upload_url": "https://uploads.github.com/repos/adhikasp/mcp-client-cli/releases/487747523/assets{?name,label}",
+  "html_url": "https://github.com/adhikasp/mcp-client-cli/releases/tag/v1.1.0",
+  "id": 487747523,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDONVnUFM4P5MPd",
-  "tag_name": "v1.0.5",
+  "node_id": "RE_kwDONVnUFM4dEm_D",
+  "tag_name": "v1.1.0",
   "target_commitish": "master",
-  "name": "Release v1.0.5",
+  "name": "Release v1.1.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2025-12-02T09:07:52Z",
-  "updated_at": "2025-12-02T09:09:32Z",
-  "published_at": "2025-12-02T09:09:32Z",
+  "created_at": "2026-12-18T10:45:59Z",
+  "updated_at": "2026-12-18T10:46:38Z",
+  "published_at": "2026-12-18T10:46:38Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/adhikasp/mcp-client-cli/tarball/v1.0.5",
-  "zipball_url": "https://api.github.com/repos/adhikasp/mcp-client-cli/zipball/v1.0.5",
-  "body": "**Full Changelog**: https://github.com/adhikasp/mcp-client-cli/compare/v1.0.3...v1.0.5"
+  "tarball_url": "https://api.github.com/repos/adhikasp/mcp-client-cli/tarball/v1.1.0",
+  "zipball_url": "https://api.github.com/repos/adhikasp/mcp-client-cli/zipball/v1.1.0",
+  "body": "## What's Changed\n* <feat>support sse and streamable-http mode by @HyokaChen in https://github.com/adhikasp/mcp-client-cli/pull/32\n\n## New Contributors\n* @HyokaChen made their first contribution in https://github.com/adhikasp/mcp-client-cli/pull/32\n\n**Full Changelog**: https://github.com/adhikasp/mcp-client-cli/compare/v1.0.6...v1.1.0",
+  "mentions_count": 1
 }
