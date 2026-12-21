@@ -36,22 +36,22 @@ Total: **1,836** lines of code across **20** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 676 · **Forks**: 83 · **Open issues**: 36 · **Contributors**: 8
+- **Stars**: 676 · **Forks**: 85 · **Open issues**: 36 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 12 · **Open PRs**: 1 · **Closed issues**: 30 · **Open issues**: 6 · **Commits**: 120
+- **Releases**: 7 · **Merged PRs**: 12 · **Open PRs**: 2 · **Closed issues**: 30 · **Open issues**: 6 · **Commits**: 120
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 2 | 0 | 11 | 0 | 4 |
-| last60d | 2026-10-21 | 2 | 2 | 0 | 11 | 0 | 4 |
-| 90d | 2026-09-21 | 2 | 2 | 0 | 11 | 0 | 4 |
-| last180d | 2026-06-23 | 2 | 2 | 0 | 11 | 0 | 4 |
-| 360d | 2025-12-25 | 2 | 2 | 1 | 13 | 0 | 4 |
-| last720d | 2024-12-30 | 7 | 9 | 1 | 29 | 4 | 47 |
+| 30d | 2026-11-21 | 2 | 2 | 1 | 11 | 0 | 4 |
+| last60d | 2026-10-22 | 2 | 2 | 1 | 11 | 0 | 4 |
+| 90d | 2026-09-22 | 2 | 2 | 1 | 11 | 0 | 4 |
+| last180d | 2026-06-24 | 2 | 2 | 1 | 11 | 0 | 4 |
+| 360d | 2025-12-26 | 2 | 2 | 2 | 13 | 0 | 4 |
+| last720d | 2024-12-31 | 7 | 9 | 2 | 29 | 4 | 46 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for mcp-client-cli lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:20:48Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:57:13Z._
