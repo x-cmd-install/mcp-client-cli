@@ -46,12 +46,12 @@ Total: **1,836** lines of code across **20** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 2 | 1 | 11 | 0 | 4 |
-| last60d | 2026-10-22 | 2 | 2 | 1 | 11 | 0 | 4 |
-| 90d | 2026-09-22 | 2 | 2 | 1 | 11 | 0 | 4 |
-| last180d | 2026-06-24 | 2 | 2 | 1 | 11 | 0 | 4 |
-| 360d | 2025-12-26 | 2 | 2 | 2 | 13 | 0 | 4 |
-| last720d | 2024-12-31 | 7 | 9 | 2 | 29 | 4 | 46 |
+| 30d | 2026-11-22 | 2 | 2 | 1 | 11 | 0 | 4 |
+| last60d | 2026-10-23 | 2 | 2 | 1 | 11 | 0 | 4 |
+| 90d | 2026-09-23 | 2 | 2 | 1 | 11 | 0 | 4 |
+| last180d | 2026-06-25 | 2 | 2 | 1 | 11 | 0 | 4 |
+| 360d | 2025-12-27 | 2 | 2 | 2 | 13 | 0 | 4 |
+| last720d | 2025-01-01 | 7 | 9 | 2 | 29 | 4 | 45 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for mcp-client-cli lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:57:13Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:20:07Z._
