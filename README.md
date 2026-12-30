@@ -14,14 +14,14 @@ x install mcp-client-cli
 
 ## Code insight
 
-Total: **1,836** lines of code across **20** files in the top 5 languages.
+Total: **1,853** lines of code across **20** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,717 | 35 | 187 | 13 |
+| Python | 1,727 | 36 | 188 | 13 |
 | Json | 54 | 0 | 0 | 2 |
 | Toml | 45 | 0 | 4 | 1 |
-| ReStructuredText | 20 | 0 | 4 | 1 |
+| ReStructuredText | 27 | 0 | 6 | 1 |
 | Markdown | 0 | 271 | 115 | 3 |
 
 ## Source
@@ -31,27 +31,27 @@ Total: **1,836** lines of code across **20** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.1.0` (2026-12-18)
-- **Last commit**: 2026-12-20
+- **Latest**: `v1.1.1` (2026-12-30)
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 675 · **Forks**: 85 · **Open issues**: 36 · **Contributors**: 8
+- **Stars**: 675 · **Forks**: 85 · **Open issues**: 36 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 12 · **Open PRs**: 3 · **Closed issues**: 30 · **Open issues**: 6 · **Commits**: 120
+- **Releases**: 8 · **Merged PRs**: 13 · **Open PRs**: 1 · **Closed issues**: 30 · **Open issues**: 6 · **Commits**: 123
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 2 | 2 | 11 | 0 | 4 |
-| last60d | 2026-10-30 | 2 | 2 | 2 | 11 | 0 | 4 |
-| 90d | 2026-09-30 | 2 | 2 | 2 | 11 | 0 | 4 |
-| last180d | 2026-07-02 | 2 | 2 | 2 | 11 | 0 | 4 |
-| 360d | 2026-01-03 | 2 | 2 | 3 | 13 | 0 | 4 |
-| last720d | 2025-01-08 | 7 | 9 | 3 | 29 | 4 | 36 |
+| 30d | 2026-11-30 | 3 | 3 | 0 | 11 | 0 | 7 |
+| last60d | 2026-10-31 | 3 | 3 | 0 | 11 | 0 | 7 |
+| 90d | 2026-10-01 | 3 | 3 | 0 | 11 | 0 | 7 |
+| last180d | 2026-07-03 | 3 | 3 | 0 | 11 | 0 | 7 |
+| 360d | 2026-01-04 | 3 | 3 | 1 | 13 | 0 | 7 |
+| last720d | 2025-01-09 | 8 | 10 | 1 | 29 | 4 | 39 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for mcp-client-cli lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:27:54Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:52:46Z._
